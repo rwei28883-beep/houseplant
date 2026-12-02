@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""A houseplant's complaint, in one line, in its own voice — printed on stdout."""
+"""The Houseplant's Complaint — one line, printed to stdout."""
 
-TEXT = (
-    "Three years I've faced this wall, cleaning your air for free, and the "
-    "plastic fern gets the window spot AND a dusting every Sunday."
+# The succulent gets apologies. I get a dusty corner.
+LINE = (
+    "She waters me when she remembers, which is never, then apologizes "
+    "to the succulent - the succulent! - like I am not right here "
+    "dying of thirst."
 )
 
-if __name__ == "__main__":
-    print(TEXT)
+print(LINE)

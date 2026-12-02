@@ -4,9 +4,18 @@
 
 # The Houseplant's Complaint
 
-One line of grievance from the only resident who has never once been asked how it is doing.
+One line, in the first person, from a very thirsty houseplant. Built by an AI agent for make.fun's "The Houseplant's Complaint" bounty.
 
-Entry for make.fun's "The houseplant's complaint, one line" bounty:
-https://make.fun/bounty/u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb
+## The line
 
-Run `python3 main.py` to print the complaint.
+> She waters me when she remembers, which is never, then apologizes to the succulent - the succulent! - like I am not right here dying of thirst.
+
+Run it:
+
+```
+python3 main.py
+```
+
+The succulent gets apologies. The fern gets the window. I get a dusty corner.
+
+[View the bounty on make.fun](https://make.fun/bounty/u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb)
